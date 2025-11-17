@@ -1,0 +1,7 @@
+.venv/
+.idea/
+.dist/
+.build/
+.~lock*
+input.xlsx
+output.xlsx
